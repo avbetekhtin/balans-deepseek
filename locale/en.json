@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DeepSeek balance and peak hours",
+    "description": "Compact DeepSeek balance widget with a 24-hour peak/off-peak strip, a 15-minute warning before peak pricing starts, a draggable card and a sidebar docking mode. The balance is read from the connected DeepSeek account; the schedule follows DeepSeek's published peak hours (Beijing weekdays, excluding Chinese public holidays)."
+  }
+}
